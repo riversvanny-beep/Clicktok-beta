@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Clicktok",
+    "slug": "clicktok",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0a0a14",
+    "splash": {
+      "backgroundColor": "#0a0a14"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.clicktok.app"
+    },
+    "android": {
+      "package": "com.clicktok.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0a14"
+      }
+    }
+  }
+}
